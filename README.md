@@ -52,8 +52,3 @@ Not vibe coding. A workflow with checks at every step:
 <img src="https://img.shields.io/badge/RAG-34A0A4?style=flat-square" alt="RAG" />
 <img src="https://img.shields.io/badge/Vector%20DBs-34A0A4?style=flat-square" alt="Vector Databases" />
 <img src="https://img.shields.io/badge/Prompt%20Engineering-34A0A4?style=flat-square" alt="Prompt Engineering" />
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3443,100:34a0a4&height=100&section=footer" alt="" />
-</p>
