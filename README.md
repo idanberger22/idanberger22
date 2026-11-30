@@ -21,7 +21,6 @@
 <img align="right" width="380" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif?raw=true" alt="coding animation" />
 
 - 🤖 **Now:** Full Stack & AI Engineer at **Melingo (Britannica)**, building a multi-tenant, multi-agent AI platform that runs sales and service for enterprise customers
-- 🧩 **Scope:** LLM agent runtime, e-commerce tool calling, WhatsApp channel, PII anonymization, monitoring, and the back-office dashboard
 - 📱 **Before:** led engineering at Saltiz (500K+ subscriber YouTube channel), shipping a social app with 20,000+ downloads
 - ⚙️ **How I work:** AI-native, with my own agentic development workflow on top of Claude Code
 - 📫 **Reach me:** idanberger22@gmail.com
@@ -61,7 +60,7 @@ Not vibe coding. A workflow with checks at every step:
 
 **Cloud & DevOps**
 <br />
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git&theme=dark" alt="AWS, Docker, Kubernetes, GitHub Actions, Git" />
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git&theme=dark" alt="AWS, Docker, Kubernetes, Git" />
 
 **AI**
 <br />
@@ -71,14 +70,6 @@ Not vibe coding. A workflow with checks at every step:
 <img src="https://img.shields.io/badge/RAG-34A0A4?style=flat-square" alt="RAG" />
 <img src="https://img.shields.io/badge/Vector%20DBs-34A0A4?style=flat-square" alt="Vector Databases" />
 <img src="https://img.shields.io/badge/Prompt%20Engineering-34A0A4?style=flat-square" alt="Prompt Engineering" />
-
-## 🐍 Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/idanberger22/idanberger22/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/idanberger22/idanberger22/output/github-snake.svg" />
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/idanberger22/idanberger22/output/github-snake.svg" />
-</picture>
 
 <!-- Footer -->
 <p align="center">
