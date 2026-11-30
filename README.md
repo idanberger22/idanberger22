@@ -1,55 +1,86 @@
-<h1 align="center">Hi 👋, I'm Idan Berger</h1>
-<h3 align="center">Full stack web developer</h3>
-
-<br>
-
-<p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
-
-
-- 🌱 I’m currently works as a full stack developer at <a href="https://www.linkedin.com/company/homeric-entertainment" target="blank">Homeric entertainment </a>
-
-- 📫 How to reach me : **idanberger22@gmail.com**
-
-- ⚡ Fun fact : I will probably beat you at table tennis.
-
-<br>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/idan-berger/" target="blank"><img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="linkedin" height="30" width="40" /></a>
-  <a href="https://www.facebook.com/profile.php?id=100000554109739" target="blank"><img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg"
-      alt="facebook" height="30" width="40" /></a>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3443,100:34a0a4&height=200&section=header&text=Idan%20Berger&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20AI%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" alt="Idan Berger - Full Stack & AI Engineer" />
 </p>
 
-<br>
+<p align="center">
+  <a href="https://github.com/idanberger22">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=34A0A4&center=true&vCenter=true&width=520&lines=Building+multi-agent+AI+platforms;Shipping+full+stack+products+end+to+end;Designing+agentic+dev+workflows" alt="Typing SVG" />
+  </a>
+</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-    <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-            alt="css3" width="40" height="40" /> </a> <a href="https://www.w3.org/html/" target="_blank"
-        rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-            alt="html5" width="40" height="40" /> </a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-        target="_blank" rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-            alt="javascript" width="40" height="40" /> </a> </a> <a href="https://nodejs.org" target="_blank"
-        rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-            alt="nodejs" width="40" height="40" /> </a>
-            <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> 
-    </a>
-    <img src="https://w7.pngwing.com/pngs/428/940/png-transparent-logo-redis-redis-icon.png" alt="mongodb" width="40" height="40"/>
-     <img src="https://www.svgrepo.com/show/374175/vue.svg" alt="vue" width="40" height="40"/> 
-            <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-            alt="react" width="40" height="40" /> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass"
-            width="40" height="40" /> </a>
-            <img src="https://e7.pngegg.com/pngimages/713/558/png-clipart-computer-icons-pro-git-github-logo-text-logo-thumbnail.png" alt="git" width="40" height="40"/>
-            </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/idan-berger/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:idanberger22@gmail.com"><img src="https://img.shields.io/badge/Email-34A0A4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+---
+
+## 👋 About me
+
+<img align="right" width="380" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif?raw=true" alt="coding animation" />
+
+- 🤖 **Now:** Full Stack & AI Engineer at **Melingo (Britannica)**, building a multi-tenant, multi-agent AI platform that runs sales and service for enterprise customers
+- 🧩 **Scope:** LLM agent runtime, e-commerce tool calling, WhatsApp channel, PII anonymization, monitoring, and the back-office dashboard
+- 📱 **Before:** led engineering at Saltiz (500K+ subscriber YouTube channel), shipping a social app with 20,000+ downloads
+- ⚙️ **How I work:** AI-native, with my own agentic development workflow on top of Claude Code
+- 📫 **Reach me:** idanberger22@gmail.com
+- 🏓 **Fun fact:** I will probably beat you at table tennis
+
+<br clear="right" />
+
+## 🧠 How I build with AI
+
+Not vibe coding. A workflow with checks at every step:
+
+| Layer | What it does |
+| --- | --- |
+| **Custom skills** | Reusable playbooks for recurring work: planning, debugging, releases, local environments |
+| **MCP integrations** | Agents work directly with Jira, Confluence, Bitbucket, Figma and cloud logs |
+| **Multi-agent pipelines** | Plan, implement, test and review code in phases, with test gates between them |
+| **Review agents** | Dedicated agents for code quality, architecture and security before code ships |
+
+## 🛠️ Tech stack
+
+**Languages**
+<br />
+<img src="https://skillicons.dev/icons?i=ts,js,py&theme=dark" alt="TypeScript, JavaScript, Python" />
+
+**Frontend & mobile**
+<br />
+<img src="https://skillicons.dev/icons?i=react,html,css,sass&theme=dark" alt="React, React Native, HTML, CSS, Sass" />
+<img src="https://img.shields.io/badge/React%20Native-iOS%20%26%20Android-34A0A4?style=flat-square&logo=react&logoColor=white" alt="React Native" />
+
+**Backend**
+<br />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Node.js, Express, FastAPI" />
+
+**Data**
+<br />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" alt="PostgreSQL, MongoDB, Redis" />
+
+**Cloud & DevOps**
+<br />
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git&theme=dark" alt="AWS, Docker, Kubernetes, GitHub Actions, Git" />
+
+**AI**
+<br />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=claude,mcp&theme=dark" alt="Claude, MCP" />
+&nbsp;
+<img src="https://img.shields.io/badge/Multi--Agent-34A0A4?style=flat-square" alt="Multi-Agent" />
+<img src="https://img.shields.io/badge/RAG-34A0A4?style=flat-square" alt="RAG" />
+<img src="https://img.shields.io/badge/Vector%20DBs-34A0A4?style=flat-square" alt="Vector Databases" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-34A0A4?style=flat-square" alt="Prompt Engineering" />
+
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/idanberger22/idanberger22/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/idanberger22/idanberger22/output/github-snake.svg" />
+  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/idanberger22/idanberger22/output/github-snake.svg" />
+</picture>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3443,100:34a0a4&height=100&section=footer" alt="" />
+</p>
