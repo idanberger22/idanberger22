@@ -1,21 +1,3 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3443,100:34a0a4&height=200&section=header&text=Idan%20Berger&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20AI%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" alt="Idan Berger - Full Stack & AI Engineer" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/idanberger22">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=34A0A4&center=true&vCenter=true&width=520&lines=Building+multi-agent+AI+platforms;Shipping+full+stack+products+end+to+end;Designing+agentic+dev+workflows" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/idan-berger/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:idanberger22@gmail.com"><img src="https://img.shields.io/badge/Email-34A0A4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
----
-
 ## 👋 About me
 
 <img align="right" width="380" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif?raw=true" alt="coding animation" />
